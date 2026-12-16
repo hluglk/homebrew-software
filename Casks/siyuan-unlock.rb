@@ -1,9 +1,9 @@
 cask "siyuan-unlock" do
   arch arm: "-arm64"
 
-  version "3.8.12"
-  sha256 arm:   "02b022cead2d5383be15696d76edc407473071b3dde717186b4697f3230491c6",
-         intel: "1d1038465a329472cd3adc992b0c9cb916fb9f7b84e307db06283e0e46c1c70c"
+  version "3.9.0"
+  sha256 arm:   "0aa7879a2c5ecfffe477d15e7589d766009802c35103a00c52ce68fb600fd5ce",
+         intel: "10e8270a8d31a42ef0585f1159e385caa49b0952bb4702131db53bea1eef47c8"
 
   url "https://github.com/appdev/siyuan-unlock/releases/download/v#{version}/siyuan-#{version}-mac#{arch}.dmg"
   name "siyuan-unlock"
