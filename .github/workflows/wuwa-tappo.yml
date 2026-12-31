@@ -76,7 +76,8 @@ jobs:
           HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
           GH_TOKEN: ${{ secrets.HOMEBREW_GITHUB_API_TOKEN }}
         run: |
-          OUTPUT=$(brew bump-cask-pr ${{ matrix.cask }} \
+          CASK_FULL="${{ github.repository }}/${{ matrix.cask }}"
+          OUTPUT=$(brew bump-cask-pr "$CASK_FULL" \
             --version="${{ steps.compare.outputs.new_version }}" \
             --no-audit \
             --no-fork 2>&1 | tee /dev/stderr)
